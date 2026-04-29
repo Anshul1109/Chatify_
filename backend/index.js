@@ -1,6 +1,7 @@
 import dns from "node:dns/promises";
 
 dns.setServers(["8.8.8.8", "1.1.1.1"]);
+// compulsory to add these 2 lines for DB connection
 
 import express from "express";
 import dotenv from "dotenv";
