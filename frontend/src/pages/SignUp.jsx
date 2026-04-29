@@ -53,11 +53,11 @@ export default function SignUp() {
     //   <div className=" w-full h-[200px] bg-slate-800"></div>
     // </div>
 
-    <div className="w-full h-[100vh] bg-[#FFFFFF] flex items-center justify-center ">
-      <div className="w-full max-w-[500px] h-[600px] bg-[#FFFFFF] rounded-lg shadow-gray-400 shadow-lg flex flex-col gap-[30px]  ">
-        <div className=" w-full h-[200px] bg-[#00ABE4] rounded-b-[30%] shadow-gray-400 shadow-lg flex items-center justify-center ">
+    <div className="w-full h-[100vh] bg-[#FFFFE3] flex items-center justify-center ">
+      <div className="w-full max-w-[500px] h-[600px] bg-[#FFFFE3] rounded-lg shadow-gray-400 shadow-lg flex flex-col gap-[30px]  ">
+        <div className=" w-full h-[200px] bg-[#6D8196] rounded-b-[30%] shadow-gray-400 shadow-lg flex items-center justify-center ">
           <h1 className=" text-gray-700 font-bold text-[20px] hover:text-yellow-500">
-            Welcome To <span className="text-white">Chatify</span>
+            Welcome To <span className="text-white">Chatly</span>
           </h1>
         </div>
         <form
@@ -71,7 +71,7 @@ export default function SignUp() {
             value={userName}
             type="text"
             placeholder="Username"
-            className="w-[90%] h-[50px]  border-2 border-[#00ABE4] outline-none rounded-lg bg-[#FFFFFF] px-[20px] py[10px] shadow-gray-200 shadow-lg "
+            className="w-[90%] h-[50px]  border-2 border-[#6D8196] outline-none rounded-lg bg-[#FFFFE3] px-[20px] py[10px] shadow-gray-200 shadow-lg "
           />
           <input
             onChange={(e) => {
@@ -80,10 +80,10 @@ export default function SignUp() {
             value={email}
             type="text"
             placeholder="Email"
-            className="w-[90%] h-[50px]  border-2 border-[#00ABE4] outline-none rounded-lg bg-[#FFFFFF] px-[20px] py[10px] shadow-gray-200 shadow-lg"
+            className="w-[90%] h-[50px]  border-2 border-[#6D8196] outline-none rounded-lg bg-[#FFFFE3] px-[20px] py[10px] shadow-gray-200 shadow-lg"
           />
 
-          <div className=" relative w-[90%] h-[50px]  border-2 border-[#00ABE4]  rounded-lg bg-[#FFFFFF]  shadow-gray-200 shadow-lg  overflow-hidden">
+          <div className=" relative w-[90%] h-[50px]  border-2 border-[#6D8196]  rounded-lg bg-[#FFFFE3]  shadow-gray-200 shadow-lg  overflow-hidden">
             <input
               onChange={(e) => {
                 setPassword(e.target.value);
@@ -91,7 +91,7 @@ export default function SignUp() {
               value={password}
               type={show ? "text" : "password"}
               placeholder="Password"
-              className="px-[20px] py[10px] w-full h-full outline-none rounded-lg"
+              className="px-[20px] py[10px] bg-[#FFFFE3] w-full h-full outline-none rounded-lg"
             />
             <span
               onClick={() => {
@@ -100,7 +100,7 @@ export default function SignUp() {
                   return prev;
                 });
               }}
-              className="absolute top-2.5 text-opacity-90 right-5 text-[14px] font-medium text-[#00ABE4] cursor-pointer"
+              className="absolute top-2.5 text-opacity-90 right-5 text-[14px] font-medium text-[#6D8196] cursor-pointer"
             >
               {show ? "Hide" : "Show"}
             </span>
@@ -114,14 +114,14 @@ export default function SignUp() {
           {err && <p className="text-red-600 font-normal">{err}</p>}
           <button
             type="submit"
-            className="px-[20px] py-[10px] bg-[#00ABE4] rounded-2xl shadow-gray-400 shadow-lg text-gray-700 font-semibold hover:shadow-inner w-[150px]  "
+            className="px-[20px] py-[10px] bg-[#6D8196] rounded-2xl shadow-gray-400 shadow-lg text-gray-700 font-semibold hover:shadow-inner w-[150px]  "
             disabled={loading}
           >
             {loading ? "Loading..." : "Signup"}
           </button>
           <p className=" text-[14px] ">
             Already Have An Account ?
-            <span className="text-[#00ABE4] font-semibold cursor-pointer">
+            <span className="text-[#6D8196] font-semibold cursor-pointer">
               <Link to="/login"> Login</Link>
             </span>
           </p>
@@ -132,3 +132,5 @@ export default function SignUp() {
 }
 
 // bg-[#20c7ff]
+
+// bg-[#6D8196]

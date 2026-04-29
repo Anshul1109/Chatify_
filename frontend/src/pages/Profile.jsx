@@ -66,7 +66,7 @@ function Profile() {
   // bg-[#00ABE4]
 
   return (
-    <div className="w-full h-[100vh] bg-slate-200 flex flex-col justify-center items-center overflow-hidden  gap-12">
+    <div className="w-full h-[100vh] bg-[#FFFFE3] flex flex-col justify-center items-center overflow-hidden  gap-12">
       <div
         onClick={() => {
           navigate("/");
@@ -75,7 +75,7 @@ function Profile() {
       >
         <IoIosArrowRoundBack className=" w-[35px]  h-[35px] text-slate-800 cursor-pointer " />
       </div>
-      <div className=" w-[200px] h-[200px] bg-white rounded-full border-4 border-[#00ABE4] shadow-gray-400 shadow-lg relative overflow-hidden   flex justify-center items-center">
+      <div className=" w-[200px] h-[200px] bg-[#FFFFE3] rounded-full border-4 border-[#6D8196] shadow-gray-400 shadow-lg relative overflow-hidden   flex justify-center items-center">
         <img
           src={frontendImage}
           alt=""
@@ -84,7 +84,7 @@ function Profile() {
             image.current.click(); //ye run hote hii file picker open kr dega , but tb hii karega jb input type file ho , is current me poora input ele ki details hoti he
           }}
         />
-        <div className="w-[35px] h-[35px]  bg-[#00ABE4] absolute bottom-4 right-4 rounded-full  ">
+        <div className="w-[35px] h-[35px]  bg-[#6D8196] absolute bottom-4 right-4 rounded-full  ">
           <BsCamera className="w-[23px] h-[23px] absolute bottom-2  right-2  text-black " />
         </div>
       </div>
@@ -117,23 +117,23 @@ function Profile() {
               return setName(e.target.value);
             }} // name set kr rhe
             value={name}
-            className="w-[350px] h-[50px]  border-2 border-[#00ABE4] outline-none rounded-lg bg-white px-[20px] py-[10px] shadow-gray-400 shadow-lg  "
+            className="w-[350px] h-[50px]  border-2 border-[#6D8196] outline-none rounded-lg bg-[#FFFFE3] px-[20px] py-[10px] shadow-gray-400 shadow-lg  "
           />
           <input
             type="text"
             placeholder="Username"
-            className="w-[350px] h-[50px]  border-2 border-[#00ABE4] outline-none rounded-lg bg-white px-[20px] py-[10px] shadow-gray-400 shadow-lg text-gray-500  "
+            className="w-[350px] h-[50px]  border-2 border-[#6D8196] outline-none rounded-lg bg-[#FFFFE3] px-[20px] py-[10px] shadow-gray-400 shadow-lg text-gray-500  "
             value={userData ? userData.userName : ""} // userData input krwa rhe he , ye standard syntax he  , value={userData?.userName} this is short syntax ,store se krwa rhe he
           />
           <input
             type="text"
             placeholder="Email"
-            className="w-[350px] h-[50px]  border-2 border-[#00ABE4] outline-none rounded-lg bg-white px-[20px] py-[10px] shadow-gray-400 shadow-lg  text-gray-500"
+            className="w-[350px] h-[50px]  border-2 border-[#6D8196] outline-none rounded-lg bg-[#FFFFE3] px-[20px] py-[10px] shadow-gray-400 shadow-lg  text-gray-500"
             value={userData ? userData.email : ""} // user email input krwa rhe he , store se
           />
           <button
             type="submit"
-            className="px-[20px] py-[10px] bg-[#00ABE4] rounded-2xl shadow-gray-400 shadow-lg text-black font-semibold hover:shadow-inner w-[150px]  "
+            className="px-[20px] py-[10px] bg-[#6D8196] rounded-2xl shadow-gray-400 shadow-lg text-black font-semibold hover:shadow-inner w-[150px]  "
             // className=" text-balance font-medium border-2 border-[#358da8] rounded-lg px-4 py-1 text-wrap "
             disabled={saving}
             // onClick={() => {

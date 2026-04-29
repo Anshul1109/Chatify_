@@ -66,19 +66,19 @@ function SideBar() {
     // isko curly braces me isliye rkha taaki apn js bhii add kr sake and jb selectedsuser he toh sm devices ke liye side baar hide kr ke mess area rkh sake
 
     <div
-      className={` lg:w-[30%] w-full h-full relative bg-[#FFFFFF] ${!selectedUser ? "block" : "hidden"} lg:block  overflow-hidden `}
+      className={` lg:w-[30%] w-full h-full relative bg-[#FFFFE3] ${!selectedUser ? "block" : "hidden"} lg:block  overflow-hidden `}
     >
       {/* // logOut  */}
       <div
         className="w-[60px]  flex justify-center items-center cursor-pointer fixed bottom-[20px]"
         onClick={handleLogout}
       >
-        <RiLogoutCircleLine className=" w-[40px] h-[40px] text-gray-950  bg-[#00ABE4] rounded-full shadow-lg shadow-gray-800 p-3" />
+        <RiLogoutCircleLine className=" w-[40px] h-[40px] text-gray-950  bg-[#6D8196] rounded-full shadow-lg shadow-gray-800 p-3" />
       </div>
 
       {/* search bar wala data ke liye div  */}
       {input.length > 0 && (
-        <div className="flex w-full h-[600px] mt-[10px] bg-[#FFFFFF] overflow-y-auto flex-col gap-[10px]  pt-[20px] absolute top-[250px] z-[150] rounded-t-2xl">
+        <div className="flex w-full h-[600px] mt-[10px] bg-[#FFFFE3] overflow-y-auto flex-col gap-[10px]  pt-[20px] absolute top-[250px] z-[150] rounded-t-2xl">
           {searchData?.map((user) => (
             <div
               onClick={() => {
@@ -86,10 +86,10 @@ function SideBar() {
                 setInput("");
                 setSearchActive(false);
               }}
-              className=" w-[95%] px-[20px] h-[70px] bg-[#FFFFFF] flex justify-start items-center gap-[20px] rounded-md cursor-pointer hover:bg-[#00ABE4] border-b-2 border-gray-500"
+              className=" w-[95%] px-[20px] h-[70px] bg-[#FFFFE3] flex justify-start items-center gap-[20px] rounded-md cursor-pointer hover:bg-[#6D8196] border-b-2 border-gray-500"
             >
               <div className="relative">
-                <div className=" w-[50px] h-[50px] bg-[#FFFFFF] rounded-full overflow-hidden  flex justify-center items-center">
+                <div className=" w-[50px] h-[50px] bg-[#FFFFE3] rounded-full overflow-hidden  flex justify-center items-center">
                   <img className="h-[100%] " src={user.image || dp} alt="" />
                 </div>
                 {onlineUsers?.includes(user._id) && (
@@ -110,9 +110,9 @@ function SideBar() {
       )}
 
       {/* // poora side baar he  */}
-      <div className=" w-full h-[300px] bg-[#00ABE4]  rounded-b-[30%] shadow-gray-400 shadow-lg flex flex-col justify-center px-[20px]">
+      <div className=" w-full h-[300px] bg-[#6D8196]  rounded-b-[30%] shadow-gray-400 shadow-lg flex flex-col justify-center px-[20px]">
         <div>
-          <h1 className="text-yellow-300 font-semibold text-3xl ">Chatify</h1>
+          <h1 className="text-yellow-300 font-semibold text-3xl ">Chatly</h1>
         </div>
 
         {/* img + username  */}
@@ -128,7 +128,7 @@ function SideBar() {
             onClick={() => {
               return navigate("/profile");
             }}
-            className=" w-[85px] h-[85px] bg-[#FFFFFF] rounded-full border-4 border-white  flex justify-center items-center overflow-hidden shadow-gray-900 shadow-lg cursor-pointer"
+            className=" w-[85px] h-[85px] bg-[#FFFFE3] rounded-full border-4 border-[#FFFFE3]  flex justify-center items-center overflow-hidden shadow-gray-900 shadow-lg cursor-pointer"
           >
             <img className="h-[100%]" src={userData.image || dp} alt="" />
           </div>
@@ -141,25 +141,25 @@ function SideBar() {
               onClick={() => {
                 setSearchActive(true);
               }}
-              className=" w-[45px] h-[45px] bg-[#FFFFFF] rounded-full border-4 border-white  flex justify-center items-center overflow-hidden shadow-gray-800 shadow-md "
+              className=" w-[45px] h-[45px] bg-[#FFFFE3] rounded-full border-4 border-[#FFFFE3]  flex justify-center items-center overflow-hidden shadow-gray-800 shadow-md "
             >
               <IoIosSearch className="   w-[20px] h-[20px] cursor-pointer " />
             </div>
           )}
 
           {searchActive && (
-            <form className="w-full h-[40px] relative bg-[#FFFFFF] flex justify-center items-center shadow-gray-800 shadow-lg gap-[20px] mt-[15px] rounded-full overflow-hidden">
+            <form className="w-full h-[40px] relative bg-[#FFFFE3] flex justify-center items-center shadow-gray-800 shadow-lg gap-[20px] mt-[15px] rounded-full overflow-hidden">
               <IoIosSearch className="w-[20px] h-[20px] ml-[10px] cursor-pointer " />
               <input
                 type="text"
                 placeholder="Search User.."
-                className="outline-none border-0 w-full text-[15px]"
+                className="outline-none border-0 w-full text-[15px] bg-[#FFFFE3]"
                 onChange={(e) => setInput(e.target.value)}
                 value={input}
               />
 
               <RxCross2
-                className="w-[20px] h-[20px] mr-[10px] cursor-pointer"
+                className="w-[20px] h-[20px] mr-[10px] cursor-pointer "
                 onClick={() => {
                   setSearchActive(false);
                 }}
@@ -180,7 +180,7 @@ function SideBar() {
                       return dispatch(setSelectedUser(user));
                     }}
                   >
-                    <div className=" w-[50px] h-[50px] bg-[#FFFFFF] rounded-full overflow-hidden shadow-gray-800 shadow-md ml-[10px] flex justify-center  items-center cursor-pointer">
+                    <div className=" w-[50px] h-[50px] bg-[#FFFFE3] rounded-full overflow-hidden shadow-gray-800 shadow-md ml-[10px] flex justify-center  items-center cursor-pointer">
                       <img
                         className="h-[100%] "
                         src={user.image || dp}
@@ -221,16 +221,16 @@ function SideBar() {
         // ></div>
       }
 
-      <div className=" mt-[20px] w-full h-[50%]  overflow-auto flex flex-col gap-[20px] items-center">
+      <div className=" mt-[20px] w-full h-[50%] bg-[#FFFFE3] overflow-auto flex flex-col gap-[20px] items-center">
         {otherUsers?.map((user) => (
           <div
             onClick={() => {
               return dispatch(setSelectedUser(user));
             }}
-            className=" w-[95%] bg-[#FFFFFF] flex justify-start items-center rounded-full gap-[20px] shadow-lg shadow-gray-500 cursor-pointer hover:bg-[#00ABE4]"
+            className=" w-[95%] bg-[#FFFFE3] flex justify-start items-center rounded-full gap-[20px] shadow-lg shadow-gray-500 cursor-pointer hover:bg-[#6D8196]"
           >
             <div className="relative">
-              <div className=" w-[50px] h-[50px] bg-[#FFFFFF] rounded-full overflow-hidden  flex justify-center shadow-md shadow-gray-500">
+              <div className=" w-[50px] h-[50px] bg-[#FFFFE3] rounded-full overflow-hidden  flex justify-center shadow-md shadow-gray-500">
                 <img className="h-[100%] " src={user.image || dp} alt="" />
               </div>
               {onlineUsers?.includes(user._id) && (

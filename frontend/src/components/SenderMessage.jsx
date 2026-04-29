@@ -32,7 +32,7 @@ function SenderMessage({ image, message }) {
         )}
 
         {message && (
-          <span className=" px-[20px] py-[10px] text-white text-[19px] rounded-tr-none rounded-2xl  bg-[#00ABE4] ">
+          <span className=" px-[20px] py-[10px] text-white text-[19px] rounded-tr-none rounded-2xl  bg-[#6D8196] ">
             {message}
           </span>
         )}
