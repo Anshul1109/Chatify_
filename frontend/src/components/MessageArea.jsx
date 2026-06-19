@@ -123,7 +123,7 @@ function MessageArea() {
     <div
       className={
         // isko curly braces me isliye rkha taaki apn js bhii add kr sake and jb selectesuser he toh sm devices ke liye side baar hide kr ke mess area rkh sake
-        `lg:w-[70%] flex flex-col relative w-full lg:block  h-[100dvh] bg-[#FFFFE3] border-l-2 border-gray-300 ${!selectedUser ? "hidden" : "block"} `
+        `lg:w-[70%] flex flex-col relative w-full lg:block  h-[100dvh] bg-[#FFFFFF] border-l-2 border-gray-300 ${!selectedUser ? "hidden" : "block"} `
       }
     >
       {/* {selectedUser && (
@@ -174,7 +174,7 @@ function MessageArea() {
         // h full tha
         <div className=" w-full h-[100dvh]">
           {/* upper sec wala div  */}
-          <div className="bg-[#6D8196] fixed z-[150] w-full h-[90px] rounded-b-[10px] shadow-lg shadow-gray-400 flex  items-center gap-[20px] ">
+          <div className="bg-[#00ABE4] fixed z-[150] w-full h-[90px] rounded-b-[10px] shadow-lg shadow-gray-400 flex  items-center gap-[20px] ">
             <div
               onClick={() => {
                 return dispatch(setSelectedUser(null));
@@ -184,7 +184,7 @@ function MessageArea() {
               <IoIosArrowRoundBack className=" w-[35px]  h-[35px] text-white cursor-pointer " />
             </div>
 
-            <div className=" w-[50px] h-[50px] bg-[#FFFFE3] rounded-full border-4 border-white  flex justify-center items-center overflow-hidden shadow-gray-500 shadow-lg cursor-pointer">
+            <div className=" w-[50px] h-[50px] bg-[#FFFFFF] rounded-full border-4 border-white  flex justify-center items-center overflow-hidden shadow-gray-500 shadow-lg cursor-pointer">
               <img
                 className="h-[100%]"
                 src={selectedUser?.image || dp}
@@ -368,7 +368,7 @@ function MessageArea() {
 
           {/* niche wala mess input area  */}
           <div
-            className="  bg-[#FFFFE3] w-full lg:w-[70%] fixed sm:bottom-0 bottom-0 h-[65px] flex justify-center items-center z-[100]"
+            className="  bg-[#FFFFFF] w-full lg:w-[70%] fixed sm:bottom-0 bottom-0 h-[65px] flex justify-center items-center z-[100]"
             // className="bg-[#FFFFFF] fixed bottom-0 left-0 right-0 h-[65px] flex justify-center items-center z-[100]"
           >
             {/*  message box me img show hogii woh img */}
@@ -376,7 +376,7 @@ function MessageArea() {
             {/* <img src={frontendImg} alt="" /> */}
             <form
               // form he input ke liye
-              className=" w-[85%] lg:w-[70%] h-[60px] rounded-full bg-[#6D8196] shadow-lg shadow-gray-400 flex gap-[20px] items-center px-[15px] z-[100]"
+              className=" w-[85%] lg:w-[70%] h-[60px] rounded-full bg-[#00ABE4] shadow-lg shadow-gray-400 flex gap-[20px] items-center px-[15px] z-[100]"
               onSubmit={handleSendMessage}
             >
               <div

@@ -30,7 +30,7 @@ function ReceiverMessage({ image, message }) {
       {/* ek or div bna or uske ander rakh do baki ke dono  */}
 
       <div
-        className="w-fit max-w-[500px] px-[20px] py-[10px] bg-[#6D8196]  flex flex-col gap-[10px]  rounded-tl-none rounded-2xl relative left-0  "
+        className="w-fit max-w-[500px] px-[20px] py-[10px] bg-[#00abe4b9]  flex flex-col gap-[10px]  rounded-tl-none rounded-2xl relative left-0  "
         ref={scroll}
       >
         {image && (
